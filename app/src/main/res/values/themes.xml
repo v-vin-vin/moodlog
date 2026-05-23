@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MoodLog" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#6B3FA0</item>
+        <item name="colorPrimaryVariant">#4A2880</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#CE93D8</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:windowBackground">#F0EBFF</item>
+        <item name="android:statusBarColor">#5B2D9E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+
+        <!-- Button styles -->
+        <item name="materialButtonStyle">@style/Widget.MoodLog.Button</item>
+    </style>
+
+    <style name="Widget.MoodLog.Button" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">16dp</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+    </style>
+</resources>

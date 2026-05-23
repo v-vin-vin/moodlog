@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6B3FA0</color>
+    <color name="primary_light">#7C4DCC</color>
+    <color name="primary_dark">#4A2880</color>
+    <color name="bg_light">#F0EBFF</color>
+    <color name="text_dark">#2D1B4E</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <color name="mood_great">#C8E6C9</color>
+    <color name="mood_good">#FFF9C4</color>
+    <color name="mood_okay">#FFE0B2</color>
+    <color name="mood_bad">#FFCDD2</color>
+    <color name="mood_awful">#EF9A9A</color>
+    <color name="card_border">#EDE7F6</color>
+    <color name="accent_pink">#CE93D8</color>
+</resources>

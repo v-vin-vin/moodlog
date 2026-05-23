@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0EBFF">
+
+    <!-- Gradient Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@drawable/bg_header_gradient"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MoodLog"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.02"
+            android:gravity="center"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbarThumbVertical="@android:color/transparent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="28dp"
+            android:paddingBottom="28dp">
+
+            <!-- How are you feeling -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How are you feeling today?"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#2D1B4E"
+                android:gravity="center"
+                android:layout_marginBottom="28dp"
+                android:lineSpacingMultiplier="1.2"/>
+
+            <!-- Mood Selector Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="#FFFFFF"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="24dp"
+                    android:paddingBottom="20dp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp">
+
+                    <!-- Emoji Circles Row -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_marginBottom="16dp">
+
+                        <!-- Great (index 4) -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                            <FrameLayout
+                                android:id="@+id/cardGreat"
+                                android:layout_width="58dp"
+                                android:layout_height="58dp"
+                                android:background="@drawable/circle_mood"
+                                android:backgroundTint="#C8E6C9"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="😄"
+                                    android:textSize="28sp"
+                                    android:gravity="center"/>
+                            </FrameLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Great" android:textSize="11sp" android:textColor="#6B3FA0"
+                                android:textStyle="bold" android:layout_marginTop="6dp"/>
+                        </LinearLayout>
+
+                        <!-- Good (index 3) -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                            <FrameLayout
+                                android:id="@+id/cardGood"
+                                android:layout_width="58dp"
+                                android:layout_height="58dp"
+                                android:background="@drawable/circle_mood"
+                                android:backgroundTint="#FFF9C4"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="🙂"
+                                    android:textSize="28sp"
+                                    android:gravity="center"/>
+                            </FrameLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Good" android:textSize="11sp" android:textColor="#6B3FA0"
+                                android:textStyle="bold" android:layout_marginTop="6dp"/>
+                        </LinearLayout>
+
+                        <!-- Okay (index 2) -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                            <FrameLayout
+                                android:id="@+id/cardOkay"
+                                android:layout_width="58dp"
+                                android:layout_height="58dp"
+                                android:background="@drawable/circle_mood"
+                                android:backgroundTint="#FFE0B2"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="😐"
+                                    android:textSize="28sp"
+                                    android:gravity="center"/>
+                            </FrameLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Okay" android:textSize="11sp" android:textColor="#6B3FA0"
+                                android:textStyle="bold" android:layout_marginTop="6dp"/>
+                        </LinearLayout>
+
+                        <!-- Bad (index 1) -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                            <FrameLayout
+                                android:id="@+id/cardBad"
+                                android:layout_width="58dp"
+                                android:layout_height="58dp"
+                                android:background="@drawable/circle_mood"
+                                android:backgroundTint="#FFCDD2"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="😔"
+                                    android:textSize="28sp"
+                                    android:gravity="center"/>
+                            </FrameLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Bad" android:textSize="11sp" android:textColor="#6B3FA0"
+                                android:textStyle="bold" android:layout_marginTop="6dp"/>
+                        </LinearLayout>
+
+                        <!-- Awful (index 0) -->
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                            <FrameLayout
+                                android:id="@+id/cardAwful"
+                                android:layout_width="58dp"
+                                android:layout_height="58dp"
+                                android:background="@drawable/circle_mood"
+                                android:backgroundTint="#EF9A9A"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:foreground="?attr/selectableItemBackgroundBorderless">
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:text="😢"
+                                    android:textSize="28sp"
+                                    android:gravity="center"/>
+                            </FrameLayout>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Awful" android:textSize="11sp" android:textColor="#6B3FA0"
+                                android:textStyle="bold" android:layout_marginTop="6dp"/>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <!-- Divider -->
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#F0EBFF"
+                        android:layout_marginBottom="14dp"/>
+
+                    <!-- Selected mood indicator -->
+                    <TextView
+                        android:id="@+id/tvSelectedMood"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Tap a mood above"
+                        android:textSize="14sp"
+                        android:textColor="#BDBDBD"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:letterSpacing="0.02"/>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Add a note label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add a note  (optional)"
+                android:textSize="13sp"
+                android:textColor="#7C4DCC"
+                android:textStyle="bold"
+                android:letterSpacing="0.06"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Note Input Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="#FFFFFF"
+                android:layout_marginBottom="24dp">
+
+                <EditText
+                    android:id="@+id/etNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:hint="Feeling productive today..."
+                    android:gravity="top"
+                    android:inputType="textMultiLine"
+                    android:maxLines="4"
+                    android:padding="16dp"
+                    android:background="@null"
+                    android:textSize="14sp"
+                    android:textColor="#333333"
+                    android:lineSpacingMultiplier="1.4"/>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Save Button -->
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Save Mood"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/bg_button_primary"
+                android:stateListAnimator="@null"
+                android:elevation="4dp"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Helper text -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Today's entry will be saved to your mood history."
+                android:textSize="12sp"
+                android:textColor="#BDBDBD"
+                android:gravity="center"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- Cancel Button -->
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Cancel"
+                android:textSize="14sp"
+                android:textColor="#6B3FA0"
+                style="@style/Widget.MaterialComponents.Button.TextButton"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
